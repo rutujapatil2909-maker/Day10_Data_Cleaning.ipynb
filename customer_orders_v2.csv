@@ -1,0 +1,9 @@
+order_id,customer_id,amount,date,Location
+201,6001,$500,2026-02-01, San Francisco
+202,6002,$600,2026-02-02,san francisco
+203,6003,$450,2026-02-03,SAN FRANCISCO 
+204,6004,,$2026-02-04, New York
+205,6005,$550,2026-02-05,new york 
+206,6006,$700,2026-02-06,Chicago
+207,6007,$650,2026-02-07, chicago
+201,6001,$500,2026-02-01,San Francisco

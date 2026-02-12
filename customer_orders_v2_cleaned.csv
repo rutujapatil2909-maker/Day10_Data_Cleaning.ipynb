@@ -1,0 +1,8 @@
+order_id,customer_id,amount,date,Location
+201,6001,,2026-02-01,San Francisco
+202,6002,,2026-02-02,San Francisco
+203,6003,,2026-02-03,San Francisco
+204,6004,,,New York
+205,6005,,2026-02-05,New York
+206,6006,,2026-02-06,Chicago
+207,6007,,2026-02-07,Chicago
